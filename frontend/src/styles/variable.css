@@ -3,10 +3,19 @@
     /* colors */
     --color-bg: #ffffff;
     --color-bg-secondary: #f7f7f7;
+    --color-text: #000000;
+    --color-text-secondary: #666666;
+    --color-border: #e5e5e5;
+    --color-primary: #171717;
+    --color-primary-hover: #333333;
+    --color-danger: #dc2626;
+    --color-danger-hover: #b91c1c;
 
     /* typography */
-    --font-family: Inter, 
-    -apple-system, 
+    --font-family: 
+    "Times New Roman",
+    "Courier New", 
+    Inter, 
     BlinkMacSystemFont,
     "Segoe UI",
     sans-serif;

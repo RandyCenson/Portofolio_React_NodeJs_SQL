@@ -1,8 +1,10 @@
-import {Link} from "react-router-dom";
+import { useState } from "react";
+import {NavLink} from "react-router-dom";
 
 function Navbar(){
+
     return(
-        <nav>   
+        <nav className= "navbar">
             <Link to="/">
             Home
             </Link>
