@@ -1,9 +1,15 @@
+import Projects from "./Projects";
+
 function Home(){
-    return(
-        <div>
-            <h1>My porto</h1>
-        </div>
-    )
+    return (
+        <main>
+            
+            <h1>selamat datang</h1> 
+            <Projects/>
+        </main>
+        
+        
+    );
 }
 
 export default Home;

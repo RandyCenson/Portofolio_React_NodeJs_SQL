@@ -1,12 +1,11 @@
-import { header } from "express-validator";
 import Navbar from "./Navbar";
-import { Children } from "react";
+import { children } from "react";
 
-function Header({Childrens}){
+function Header({children}){
     return(
         <header className="site-header">
             <div className="container">
-                {Children}
+                {children}
             </div>
         </header>
     )
