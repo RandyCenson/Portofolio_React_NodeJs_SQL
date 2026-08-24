@@ -1,23 +1,5 @@
 import ProjectCard from "../components/project/ProjectCard";
-
-const projects = [
-    {
-        id: 1,
-        title: "porto web 1",
-        description: "desc singkat",
-        category: "web develop",
-        technology: "React+Vite",
-        year: 2026
-    },
-    {
-        id: 2,
-        title: "porto web 2",
-        description: "desc singkat",
-        category: "mobile develop",
-        technology: "idk",
-        year: 2026
-    },
-]
+import projects from "../data/projects"
 
 function Projects(){
     return(

@@ -3,6 +3,7 @@ import Home from "../pages/Home";
 import Projects from "../pages/Projects";
 import ProjectDetail from "../pages/ProjectDetail";
 import Experiences from "../pages/Experiences";
+import ExperienceDetail from "../pages/ExperienceDetail";
 import Login from "../pages/Login";
 // components
 import Header from "../components/layout/Header"
@@ -17,8 +18,9 @@ function Router(){
         <Routes>
             <Route path="/" element={<Home/>}/>
             <Route path="/projects" element={<Projects/>}/>
-            <Route path="/projects/:id" element={<ProjectDetail/>}/>
+            <Route path="/project/:id" element={<ProjectDetail/>}/>
             <Route path="/experiences" element={<Experiences/>}/>
+            <Route path="/experience/:id" element={<ExperienceDetail/>}/>
             <Route path="/login" element={<Login/>}/>
         </Routes>
 

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 function ProjectCard({project}){
     return(
-        <article className="project-item">
+        <div className="content-card project-card">
             {/* title */}
             <h2 className="project-item-title">
                 {project.title}
@@ -18,7 +18,7 @@ function ProjectCard({project}){
                     Category: {project.category}
                 </span>
                 <span>
-                    Year: {project.year}
+                    Period: {project.period}
                 </span>
             </div>
             
@@ -26,7 +26,7 @@ function ProjectCard({project}){
                 View Project
             </Link>
 
-        </article>
+        </div>
     )
 }
 
