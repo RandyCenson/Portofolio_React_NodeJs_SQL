@@ -15,9 +15,9 @@ function ExperienceDetail(){
         );
     }
     return(
-        <main>
+        <main className="detail-page experience-detail-page">
             {/* atas */}
-            <div className="experience-detail-top">
+            <div className="detail-top experience-detail-top">
                 <button><Link to="/experiences">Back</Link></button>
                 <span>Experience ID: {id}</span>
             </div>
@@ -56,7 +56,7 @@ function ExperienceDetail(){
             </section>
 
             {/* bawah */}
-            <section className="experience-content">
+            <section className="detail-content experience-content">
                 <h2>Overview</h2>
                 <p>{experience.overview}</p>
 

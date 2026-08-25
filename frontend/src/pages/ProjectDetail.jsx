@@ -21,8 +21,8 @@ function ProjectDetail(){
 
     return (
 
-        <main className="project-detail-page">
-            <div className="project-detail-top">
+        <main className="detail-page project-detail-page">
+            <div className="detail-top project-detail-top">
                 <button><Link to={"/projects"}>Show Projects</Link></button>
                 <span>Project ID: {project.id}</span>
             </div>
@@ -67,7 +67,7 @@ function ProjectDetail(){
                 </div>
             </section>
             {/* section 2 (bawah) */}
-            <section className="project-content">
+            <section className="detail-content project-content">
                 <h2>Problem</h2>    
                 <p>{project.problem}</p>
                 <h2>Solution</h2>
