@@ -1,5 +1,3 @@
-// import { useState } from "react";
-import {NavLink} from "react-router-dom";
 import { Link } from "react-router-dom";
 
 function Navbar(){
@@ -14,9 +12,6 @@ function Navbar(){
             </Link>
             <Link to="/experiences">
             Experiences
-            </Link>
-            <Link to="/login">
-            Login
             </Link>
         </nav>
     )
